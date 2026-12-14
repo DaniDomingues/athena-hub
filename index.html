@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ATHENA · Planejamento de marketing</title>
+<meta name="theme-color" content="#060a13">
+<script>document.documentElement.dataset.theme=localStorage.getItem("hub_theme")||"dark"</script>
+<style>
+:root,[data-theme=dark]{--sans:"Poppins","Sora","Plus Jakarta Sans","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;--page:radial-gradient(60vmax 50vmax at 0% 0%,#ff8f5a 0,transparent 60%),radial-gradient(60vmax 50vmax at 100% 0%,#4f6bff 0,transparent 55%),radial-gradient(70vmax 60vmax at 60% 110%,#b36bff 0,transparent 60%),#241a3a;--frame:#0c0d11;--panel:#16181f;--panel2:#1e2129;--line:rgba(255,255,255,.08);--ink:#f4f5f8;--mute:#8d93a3;--input:#1e2129;--acc:#8db8ff;--ok:#6fe3a5;--bad:#ff7a7a;--warm:#f7d85a;--soft:rgba(141,184,255,.12);--glow:rgba(141,184,255,.16);--onink:#0c0d11;--shadow:0 30px 70px -30px rgba(0,0,0,.8);--r:24px;--ease:cubic-bezier(.22,1,.36,1);--y:#f7d85a;--p:#f5a9c9;--l:#b79cff;--g:#a6e38a;--b:#8db8ff;--o:#ff9f6b;--m:#6fd8c8}
+[data-theme=light]{--page:radial-gradient(60vmax 50vmax at 0% 0%,#ffd9b8 0,transparent 60%),radial-gradient(60vmax 50vmax at 100% 10%,#c9d6ff 0,transparent 55%),radial-gradient(70vmax 60vmax at 50% 110%,#f7c6dd 0,transparent 60%),#f3ece0;--frame:#f8f3e8;--panel:#fffdf8;--panel2:#f1ebdd;--line:rgba(20,18,10,.1);--ink:#14110a;--mute:#6d675a;--input:#fffdf8;--acc:#4b3df0;--ok:#16905f;--bad:#cf3b3b;--warm:#a8700a;--soft:rgba(75,61,240,.08);--glow:rgba(75,61,240,.12);--onink:#fffdf8;--shadow:0 30px 60px -34px rgba(60,40,10,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}[data-theme=light]{color-scheme:light}
+body{margin:0;font:14.5px/1.5 var(--sans);color:var(--ink);background:var(--page) fixed;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .5s}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--acc);color:var(--onink)}
+#sp{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--y),var(--p),var(--l),var(--b));z-index:90}
+.app{display:grid;grid-template-columns:92px minmax(0,1fr);max-width:1580px;margin:22px auto;min-height:calc(100vh - 44px);background:var(--frame);border-radius:38px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:clip;transition:background .5s}
+aside{padding:16px 0 16px 16px}
+.rail{position:sticky;top:38px;height:calc(100vh - 76px);width:68px;border-radius:28px;background:#08090c;color:#fff;padding:14px 10px;display:flex;flex-direction:column;overflow:hidden;z-index:30;transition:width .45s var(--ease),box-shadow .45s;border:1px solid rgba(255,255,255,.06)}
+.rail:hover{width:248px;box-shadow:0 30px 60px -10px rgba(0,0,0,.6)}
+.lb{opacity:0;white-space:nowrap;transition:opacity .3s}.rail:hover .lb{opacity:1}
+.brand{display:flex;gap:12px;align-items:center;margin:2px 2px 22px}
+.mark{width:44px;height:44px;flex:none;border-radius:15px;background:var(--y);display:grid;place-items:center;color:#14110a;font:700 20px var(--sans);transform:rotate(-6deg);transition:transform .5s var(--ease)}
+.rail:hover .mark{transform:rotate(6deg) scale(1.05)}
+.brand h1{font:600 15px/1.1 var(--sans);margin:0}.brand .sub{font-size:10.5px;color:#8d93a3;letter-spacing:.16em;text-transform:uppercase;margin-top:3px}
+aside a.nv{display:flex;align-items:center;gap:14px;padding:12px 13px;border-radius:16px;color:#9aa0b0;text-decoration:none;font-size:14px;margin-bottom:4px;position:relative;white-space:nowrap;transition:color .25s,background .25s}
+aside a.nv svg{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+aside a.nv:hover{color:#fff;background:rgba(255,255,255,.07)}
+aside a.nv.on{color:#14110a;background:#fff;font-weight:600}
+.kbd{margin:0 0 12px;display:flex;gap:14px;align-items:center;padding:12px 13px;border-radius:16px;color:#9aa0b0;font-size:13.5px;cursor:pointer;background:rgba(255,255,255,.06);white-space:nowrap;transition:background .25s}
+.kbd:hover{background:rgba(255,255,255,.12)}.kbd svg{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round}
+.kbd kbd{margin-left:auto;font:11px ui-monospace,Consolas,monospace;border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:1px 6px}
+aside .foot{margin-top:auto;font-size:12.5px;color:#9aa0b0;display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.foot .row1{display:flex;align-items:center;gap:14px;padding:0 13px;white-space:nowrap}
+.sv{display:inline-flex;align-items:center;gap:10px}.dot{width:9px;height:9px;flex:none;border-radius:50%;background:var(--ok);animation:pulse 2.4s infinite}
+.sv.sav .dot{background:var(--warm)}.sv.err .dot{background:var(--bad)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(111,227,165,.5)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.theme{margin:2px 0 0;cursor:pointer;border:0;background:rgba(255,255,255,.07);border-radius:14px;padding:9px 13px;font-size:12.5px;color:#c9cdd8;white-space:nowrap;text-align:left;transition:background .25s}.theme:hover{background:rgba(255,255,255,.14)}
+main{padding:30px 38px 80px;min-width:0}
+.top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:24px;align-items:flex-end}
+h2{margin:0;font:600 clamp(28px,3.4vw,42px)/1.08 var(--sans);letter-spacing:-.035em}h2 em{font-style:normal;color:var(--y)}
+[data-theme=light] h2 em{color:#d68a00}
+.lead{color:var(--mute);margin:8px 0 0;max-width:640px;font-size:14.5px}
+h3{margin:28px 0 12px;font:600 18px/1 var(--sans);letter-spacing:-.02em}
+.btn{border:0;background:var(--panel2);border-radius:999px;padding:10px 20px;cursor:pointer;font-size:13.5px;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px;transition:transform .35s var(--ease),background .25s,box-shadow .3s;will-change:transform}
+.btn:hover{background:var(--line)}.btn:active{transform:scale(.95)!important}
+.btn.pri{background:var(--ink);color:var(--onink);font-weight:600}.btn.pri:hover{box-shadow:0 10px 30px -8px var(--ink)}
+.btn.sm{padding:5px 13px;font-size:12.5px}.btn.del{color:var(--bad)}.btn.del:hover{background:rgba(255,122,122,.14)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card,.kc,.month,.bsec,.tablewrap,.panel{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);transition:transform .45s var(--ease),border-color .3s,box-shadow .4s}
+.card{padding:22px;overflow:hidden}
+.card::before,.kc::before,.tab::before,.tile::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 70%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover::before,.kc:hover::before,.tab:hover::before{opacity:1}
+.card .n,.tile .n{font:600 44px/1 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.card .l,.tile .l{font-size:12.5px;color:var(--mute);margin-top:8px}
+.card.link,.tile.link{cursor:pointer}.card.link:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.tile{position:relative;border-radius:var(--r);padding:20px 22px;color:#16130a;overflow:hidden;transition:transform .45s var(--ease),box-shadow .4s;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.tile .l{color:rgba(22,19,10,.62)}.tile .tt{font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tile.link:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 26px 50px -22px rgba(0,0,0,.55)}
+.ty{background:var(--y)}.tp{background:var(--p)}.tl{background:var(--l)}.tg{background:var(--g)}.tb{background:var(--b)}.to{background:var(--o)}.tm{background:var(--m)}
+.go{width:34px;height:34px;border-radius:50%;background:#16130a;color:#fff;display:grid;place-items:center;flex:none;transition:transform .4s var(--ease)}.go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.link:hover .go{transform:rotate(45deg) scale(1.1)}
+.delta{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;background:rgba(22,19,10,.12)}
+.mini{display:flex;gap:5px;align-items:flex-end;height:42px;margin-top:10px}.mini i{flex:1;background:rgba(22,19,10,.8);border-radius:6px 6px 3px 3px;transform-origin:bottom;animation:grow2 1s var(--ease) both}
+@keyframes grow2{from{transform:scaleY(.05)}}
+.pastel>.card{color:#16130a;border:0}.pastel>.card .l{color:rgba(22,19,10,.62)}.pastel>.card .note{color:rgba(22,19,10,.6)}.pastel>.card .bar{background:rgba(22,19,10,.14)}.pastel>.card .bar i{background:#16130a}
+.pastel>.card:nth-child(5n+1){background:var(--y)}.pastel>.card:nth-child(5n+2){background:var(--p)}.pastel>.card:nth-child(5n+3){background:var(--l)}.pastel>.card:nth-child(5n+4){background:var(--g)}.pastel>.card:nth-child(5n+5){background:var(--b)}
+.pastel>.card::before{display:none}
+.hm{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}
+.panel{padding:22px}.panel .ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-weight:600;font-size:15px}
+.bars{display:flex;gap:14px;align-items:flex-end;height:170px;padding-top:8px}
+.bars .bc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:8px;font-size:12px;color:var(--mute)}
+.bars i{width:100%;border-radius:14px;background:var(--c,var(--b));min-height:8px;transform-origin:bottom;animation:grow2 1.1s var(--ease) both;position:relative}
+.bars b{color:var(--ink);font-size:12px;font-weight:600}
+.donut{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center}
+.donut svg{width:150px;height:150px;transform:rotate(-90deg)}.donut circle{fill:none;stroke-width:13;stroke-linecap:round;animation:ringin 1.2s var(--ease) both}
+@keyframes ringin{from{stroke-dasharray:0 251.4}}
+.donut .ctr{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:600 28px var(--sans);pointer-events:none}.donut .ctr small{display:block;font:400 11px var(--sans);color:var(--mute)}
+.leg{display:grid;gap:7px;font-size:13px}.leg div{display:flex;align-items:center;gap:8px;color:var(--mute)}.leg i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}.leg b{margin-left:auto;color:var(--ink)}
+.cal .nav{display:flex;gap:6px}.cal .nav button{width:30px;height:30px;border-radius:50%;border:0;background:var(--panel2);cursor:pointer}.cal .nav button:hover{background:var(--line)}
+.cg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:12.5px}.cg span.h{color:var(--mute);font-size:11px;padding:4px 0}
+.cg a{position:relative;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;text-decoration:none;color:var(--ink);transition:background .25s,transform .3s var(--ease)}.cg a:hover{background:var(--panel2);transform:scale(1.12)}
+.cg a.ev{background:var(--p);color:#16130a;font-weight:600}.cg a.ev.hol{background:var(--o)}.cg a.today{outline:2px solid var(--ink)}.cg a.z{color:var(--mute);opacity:.35;pointer-events:none}
+.tln{display:grid;gap:8px}.tln .ti{display:grid;grid-template-columns:46px 1fr;gap:12px;padding:11px 12px;border-radius:18px;background:var(--panel2);cursor:pointer;transition:transform .35s var(--ease)}.tln .ti:hover{transform:translateX(4px)}
+.tln .dt{font:600 18px/1 var(--sans);text-align:center}.tln .dt small{display:block;font:500 10px var(--sans);color:var(--mute);text-transform:uppercase;margin-top:3px}.tln .tx{font-size:13.5px;font-weight:500}.tln .tx small{display:block;color:var(--mute);font-weight:400;font-size:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.chip{border:0;background:var(--panel2);border-radius:999px;padding:6px 15px;font-size:13px;cursor:pointer;user-select:none;transition:all .25s var(--ease)}.chip:hover{background:var(--line)}.chip.on{background:var(--ink);color:var(--onink);font-weight:600}
+.pill{display:inline-block;border-radius:999px;padding:2px 11px;font-size:11.5px;font-weight:500;background:var(--soft);color:var(--acc);white-space:nowrap}
+.pill.f{background:rgba(255,122,122,.15);color:var(--bad)}.pill.c{background:rgba(141,184,255,.15);color:var(--acc)}.pill.s{background:rgba(247,216,90,.17);color:var(--warm)}.pill.d{background:rgba(111,227,165,.16);color:var(--ok)}
+.f label{display:block;font-size:12px;color:var(--mute);margin:14px 0 6px;font-weight:500}
+.f input,.f select,.f textarea,td input,td select,td textarea,.tools select,.tools input{width:100%;border:1px solid transparent;background:var(--input);border-radius:15px;padding:11px 14px;transition:border-color .25s,box-shadow .25s}
+.tools select,.tools input{width:auto;border-radius:999px;cursor:pointer}
+.f textarea{min-height:64px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px var(--glow)}
+select option{background:var(--panel);color:var(--ink)}input::placeholder,textarea::placeholder{color:var(--mute);opacity:.6}
+.cols{display:flex;gap:12px;flex-wrap:wrap}.cols>*{flex:1 1 180px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 22px;padding:6px;background:var(--panel);border-radius:22px;width:fit-content;max-width:100%;border:1px solid var(--line)}
+.tab{position:relative;overflow:hidden;padding:9px 18px;border-radius:16px;background:transparent;cursor:pointer;font-weight:500;color:var(--mute);transition:all .3s var(--ease)}
+.tab:hover{color:var(--ink)}.tab.on{color:var(--onink);background:var(--ink);font-weight:600}
+.tab small{display:block;font-weight:400;font-size:11px;opacity:.7}
+.tablewrap{overflow:auto;border-radius:var(--r)}table{border-collapse:separate;border-spacing:0 4px;width:100%;min-width:980px;padding:8px}
+th{color:var(--mute);font-size:11.5px;text-align:left;padding:12px 10px;white-space:nowrap;font-weight:500}
+td{background:var(--panel2);padding:6px;vertical-align:top}td:first-child{border-radius:16px 0 0 16px}td:last-child{border-radius:0 16px 16px 0}td input,td select{background:transparent;border-radius:10px;padding:8px 9px}tbody tr{transition:transform .3s var(--ease)}tbody tr:hover{transform:scale(1.003)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 120px 130px 34px;gap:8px;margin:7px 0}
+.row3{display:grid;grid-template-columns:minmax(0,1fr) 74px 74px 34px;gap:6px;margin:7px 0}.row3 input,.row input{padding:10px 8px}.row3 .btn,.row .btn{padding:4px 0;justify-content:center}
+.ribbon{position:sticky;top:0;z-index:5;padding:10px 12px;display:flex;gap:8px;overflow:auto;margin-bottom:14px;background:var(--panel);border:1px solid var(--line);border-radius:22px}
+.ribbon a{flex:0 0 auto;text-decoration:none;color:var(--mute);background:transparent;border-radius:999px;padding:6px 14px;font-size:13px;transition:all .25s}.ribbon a:hover{background:var(--panel2);color:var(--ink)}.ribbon a b{color:var(--ink);margin-left:6px;background:var(--y);color:#16130a;border-radius:999px;padding:0 7px;font-size:11px}
+.month{padding:26px 28px;margin:18px 0;scroll-margin-top:80px}
+.month h4{margin:0 0 10px;font:600 26px var(--sans);letter-spacing:-.03em}.month h4 small{display:block;font:400 13px var(--sans);color:var(--mute);margin-top:4px;letter-spacing:0}
+.date{display:grid;grid-template-columns:64px 1fr auto;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.date .d{font:600 26px/1 var(--sans);letter-spacing:-.03em}.date .d small{display:block;font:500 11px var(--sans);color:var(--mute);text-transform:uppercase;letter-spacing:.1em;margin-top:4px}
+.date.hol .d{color:var(--o)}.date .t{font-weight:600}.date .s{font-size:13px;color:var(--mute);margin-top:2px}
+.it{display:flex;gap:10px;align-items:center;background:var(--panel2);border-radius:16px;padding:9px 14px;margin:8px 0;cursor:pointer;font-size:14px;transition:transform .35s var(--ease)}.it:hover{transform:translateX(6px)}
+.kan{display:grid;grid-template-columns:repeat(5,minmax(250px,1fr));gap:14px;overflow:auto;padding-bottom:14px}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;min-height:360px;transition:background .3s,box-shadow .3s}
+.col.over{background:var(--soft);box-shadow:0 0 0 3px var(--acc)}
+.col h4{margin:0 0 12px;font-size:14px;font-weight:600;background:var(--c,var(--b));color:#16130a;border-radius:18px;padding:13px 16px;display:flex;justify-content:space-between;align-items:center}
+.col h4 .pill{background:rgba(22,19,10,.16);color:#16130a;font-weight:700}
+.col[data-col="Ideia"]{--c:var(--l)}.col[data-col="Em produção"]{--c:var(--y)}.col[data-col="Em revisão"]{--c:var(--b)}.col[data-col="Aprovado"]{--c:var(--g)}.col[data-col="Publicado"]{--c:var(--m)}
+.kc{padding:14px 15px;margin:10px 0;cursor:grab;font-size:14px;overflow:hidden;background:var(--panel2);border:0}
+.kc:hover{transform:translateY(-4px) rotate(-.5deg);box-shadow:var(--shadow)}.kc:active{cursor:grabbing}
+.kc b{display:block;margin-bottom:8px;font-weight:600}.kc .m{font-size:12px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.modal{position:fixed;inset:0;background:rgba(6,6,10,.62);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;z-index:80;padding:20px;animation:fade .3s}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:30px;padding:30px;max-width:660px;width:100%;max-height:92vh;overflow:auto;box-shadow:var(--shadow);animation:pop .5s var(--ease)}
+@keyframes fade{from{opacity:0}}@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.bar{height:7px;border-radius:99px;background:var(--line);overflow:hidden;min-width:70px;margin-top:10px}.bar i{display:block;height:100%;background:var(--ink);border-radius:99px;transition:width 1.1s var(--ease)}
+.note{font-size:13px;color:var(--mute);margin:10px 2px}.note a{color:var(--acc)}
+.gate{min-height:100vh;display:grid;grid-template-columns:1.15fr 1fr;background:var(--frame)}
+.gate .hl{padding:52px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.gate .hl .big{font:700 clamp(150px,24vw,360px)/.85 var(--sans);color:transparent;-webkit-text-stroke:1.5px var(--line);letter-spacing:-.07em;margin-left:-8px;animation:rise 1.4s var(--ease) both;position:relative}
+.gate .hl h1{font:600 clamp(30px,3.8vw,52px)/1.05 var(--sans);letter-spacing:-.04em;margin:0;max-width:540px;animation:rise 1s .15s var(--ease) both;position:relative}.gate .hl h1 em{font-style:normal;color:var(--y)}
+.gate .hl .brand h1{font-size:16px;max-width:none;animation:none;letter-spacing:0}
+.gate .fm{display:flex;flex-direction:column;justify-content:center;padding:56px;max-width:540px;width:100%;margin:0 auto;animation:rise 1s .3s var(--ease) both}
+.gate .fm h2{font-size:34px}
+.gate.solo{display:block}.gate.solo .fm{min-height:100vh}
+.shp{position:absolute;pointer-events:none;opacity:.95}
+.s1{width:150px;height:150px;border-radius:50%;background:var(--y);right:12%;top:18%;animation:fl 9s ease-in-out infinite}
+.s2{width:120px;height:120px;border-radius:34px;background:var(--p);right:34%;top:46%;transform:rotate(14deg);animation:fl 11s ease-in-out infinite reverse}
+.s3{width:130px;height:130px;background:var(--l);border-radius:50% 50% 12% 50%;right:8%;top:56%;animation:fl 13s ease-in-out infinite}
+.s4{width:100px;height:100px;background:var(--g);clip-path:polygon(50% 0,100% 100%,0 100%);right:42%;top:14%;animation:fl 10s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translate(18px,-22px) rotate(20deg)}}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--onink);padding:11px 22px;border-radius:999px;z-index:99;font-size:14px;font-weight:500;box-shadow:var(--shadow);animation:toast 2.5s var(--ease) forwards}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,20px)}12%,85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,10px)}}
+.bsec{padding:10px 28px 26px;margin:16px 0}
+.pal{padding:6px}.pal input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 8px;font-size:17px}.pal input:focus{box-shadow:none}
+.pal .o{display:flex;justify-content:space-between;padding:12px 14px;border-radius:16px;cursor:pointer;color:var(--mute)}.pal .o.on,.pal .o:hover{background:var(--panel2);color:var(--ink)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.anim .top,.anim .tile,.anim .panel,.anim .card,.anim .month,.anim .bsec,.anim .col,.anim .tabs,.anim .tablewrap,.anim .chips,.anim .ribbon,.anim h3,.anim .it,.anim .tools,.anim .ti{animation:rise .9s var(--ease) both;animation-delay:calc(var(--i,0)*55ms)}
+.anim .kc{animation:rise .7s var(--ease) both;animation-delay:calc(var(--i,0)*35ms)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}::-webkit-scrollbar{height:8px;width:8px}::-webkit-scrollbar-thumb{background:var(--line);border-radius:8px}
+@media (max-width:1180px){.hm{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media (max-width:900px){body{background-attachment:scroll}.app{grid-template-columns:1fr;margin:0;border-radius:0;border:0}aside{padding:10px}.rail{position:static;height:auto;width:100%;flex-direction:row;flex-wrap:wrap;align-items:center;padding:8px;border-radius:22px}.rail:hover{width:100%}.lb,.kbd,aside .foot,.brand>div{display:none}.brand{margin:0 8px 0 4px}aside a.nv{margin:0;padding:10px}main{padding:20px 16px 70px}.date{grid-template-columns:50px 1fr}.date .acts{grid-column:1/-1}.row,.row3{grid-template-columns:1fr 1fr}.gate{grid-template-columns:1fr}.gate .hl{padding:28px;min-height:46vh}.gate .fm{padding:28px}.bento{grid-template-columns:1fr 1fr}.donut{grid-template-columns:1fr;justify-items:center}}
+@media (max-width:640px){aside{position:sticky;top:0;z-index:30;padding:8px 10px}.rail{flex-wrap:nowrap;overflow-x:auto;justify-content:space-between;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.tabs{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;margin-bottom:16px}.tabs::-webkit-scrollbar{display:none}.tabs>*{flex:0 0 auto;white-space:nowrap}.pastel{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}.pastel>.card{padding:16px}.pastel>.card .v,.pastel>.card .n{font-size:26px}.top{flex-direction:column;align-items:flex-start;gap:14px}h2{font-size:30px}.tile{min-height:150px}}
+@media (max-width:900px){.shp{opacity:.4;transform:scale(.6);transform-origin:right top}.gate .hl{min-height:36vh;gap:24px}.gate .hl .big{font-size:110px}.gate .hl h1{position:relative;z-index:2}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+@media print{aside,.btn,.tabs,.noprint,.grain,#sp{display:none!important}body{background:#fff}.app{display:block;box-shadow:none;border:0;background:#fff;margin:0}main{padding:0}h2,body{color:#000}.bsec,.card{border:1px solid #bbb;background:#fff}.f label{color:#444}input,textarea{background:#fff!important;color:#000}}
+.bars .bw{flex:1;width:100%;display:flex;align-items:flex-end}
+</style>
+</head>
+<body>
+<div class="grain"></div><div id="sp"></div>
+<div id="root"></div>
+<div id="modal"></div>
+<script src="config.js"></script>
+<script src="demo-data.js"></script>
+<script>
+/* configuração vem de config.js (veja config.example.js) */
+const CFG=window.ATHENA_CONFIG||{};
+const API=String(CFG.API_URL||"").replace(/\/+$/,"");
+const KEY=String(CFG.API_KEY||"");
+let DEMO=false;const DEMO_STORE={};
+const MESES=["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+const TEMAS=["Janeiro Branco","Fevereiro Roxo e Laranja","Março Lilás · Mês da Mulher","Abril Azul · Abril Verde","Maio Amarelo","Junho Vermelho · Orgulho LGBTQIA+","Julho Amarelo","Agosto Dourado · Agosto Lilás","Setembro Amarelo · Setembro Verde","Outubro Rosa","Novembro Azul · Novembro Negro","Dezembro Vermelho · Dezembro Laranja"];
+const CAL=[[1,1,"Confraternização Universal","Feriado","",""],[1,29,"Dia Nacional da Visibilidade Trans","Diversidade e inclusão","",""],[2,8,"Carnaval (segunda)","Feriado","",""],[2,9,"Carnaval (terça)","Feriado","",""],[2,10,"Quarta-feira de Cinzas","Feriado","",""],[3,8,"Dia Internacional da Mulher","Diversidade e inclusão","",""],[3,15,"Dia do Consumidor","Comercial","",""],[3,21,"Dia Internacional contra a Discriminação Racial","Diversidade e inclusão","",""],[3,26,"Sexta-feira Santa","Feriado","",""],[3,28,"Páscoa","Data comemorativa","",""],[4,2,"Dia Mundial de Conscientização do Autismo","Diversidade e inclusão","",""],[4,7,"Dia Mundial da Saúde","Saúde e bem-estar","",""],[4,21,"Tiradentes","Feriado","",""],[4,28,"Dia Mundial da Segurança e Saúde no Trabalho","Saúde e bem-estar","",""],[5,1,"Dia do Trabalhador","Feriado","",""],[5,9,"Dia das Mães","Comercial","","2º domingo de maio"],[5,13,"Dia da Abolição da Escravatura","Diversidade e inclusão","",""],[5,17,"Dia Internacional contra a LGBTfobia","Diversidade e inclusão","",""],[5,27,"Corpus Christi","Feriado","",""],[6,5,"Dia Mundial do Meio Ambiente","Data comemorativa","",""],[6,12,"Dia dos Namorados","Comercial","",""],[6,24,"São João (Festa Junina)","Data comemorativa","",""],[6,28,"Dia Internacional do Orgulho LGBTQIA+","Diversidade e inclusão","",""],[7,20,"Dia do Amigo","Data comemorativa","",""],[7,25,"Dia da Mulher Negra Latino-Americana e Caribenha","Diversidade e inclusão","",""],[7,26,"Dia dos Avós","Data comemorativa","",""],[8,8,"Dia dos Pais","Comercial","","2º domingo de agosto"],[8,29,"Dia Nacional da Visibilidade Lésbica","Diversidade e inclusão","",""],[9,7,"Independência do Brasil","Feriado","",""],[9,10,"Dia Mundial de Prevenção do Suicídio","Saúde e bem-estar","",""],[9,15,"Dia do Cliente","Comercial","",""],[9,21,"Dia Nacional de Luta da Pessoa com Deficiência","Diversidade e inclusão","",""],[9,30,"Dia da Secretária","Data comemorativa","",""],[10,1,"Dia Internacional da Pessoa Idosa","Diversidade e inclusão","",""],[10,12,"Nossa Senhora Aparecida e Dia das Crianças","Feriado","",""],[10,15,"Dia do Professor","Data comemorativa","",""],[10,31,"Halloween","Comercial","",""],[11,2,"Finados","Feriado","",""],[11,15,"Proclamação da República","Feriado","",""],[11,20,"Dia Nacional de Zumbi e da Consciência Negra","Feriado","",""],[11,25,"Dia pela Eliminação da Violência contra a Mulher","Diversidade e inclusão","",""],[11,26,"Black Friday","Comercial","",""],[12,1,"Dia Mundial de Luta contra a AIDS","Saúde e bem-estar","",""],[12,3,"Dia Internacional da Pessoa com Deficiência","Diversidade e inclusão","",""],[12,24,"Véspera de Natal","Feriado","",""],[12,25,"Natal","Feriado","",""],[12,31,"Véspera de Ano-Novo","Feriado","",""]];
+const CANAIS=["Instagram","Facebook","TikTok","YouTube","LinkedIn","WhatsApp","Site / Blog","E-mail","Loja / Offline","Outro"];
+const FORMATOS=["Reels","Carrossel","Post estático","Stories","Vídeo longo","Artigo","Newsletter","Material impresso","Outro"];
+const COLS=["Ideia","Em produção","Em revisão","Aprovado","Publicado"];
+const STAT=["Não iniciada","Em andamento","Concluída","Pausada"];
+const TIPOS=["Pago","Orgânico","Offline","Parceria"];
+const TRI=[["q1","1º trimestre","Jan–Mar"],["q2","2º trimestre","Abr–Jun"],["q3","3º trimestre","Jul–Set"],["q4","4º trimestre","Out–Dez"]];
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num=v=>{const n=parseFloat(v);return isNaN(n)?0:n};
+const brl=n=>"R$ "+num(n).toLocaleString("pt-BR",{maximumFractionDigits:2});
+const pad=n=>String(n).padStart(2,"0");
+const uid=()=>Math.random().toString(36).slice(2,10);
+const DIAS=["dom","seg","ter","qua","qui","sex","sáb"];
+const dowM=(m,d)=>DIAS[new Date(2027,m-1,d).getDay()];
+const tri=m=>"q"+Math.ceil(m/3);
+const opts=(l,v,blank)=>(blank?'<option value=""></option>':"")+l.map(o=>`<option${o===v?" selected":""}>${esc(o)}</option>`).join("");
+
+/* ---------- armazenamento (servidor) ---------- */
+let docs={},dirty=new Set(),gone=new Set(),timer=null,me=localStorage.getItem("hub_user")||"",code=localStorage.getItem("hub_code")||"";
+let sstate="ok";
+async function hubFetch(path,opt={}){
+  if(DEMO){ /* modo demonstração: tudo na memória do navegador, nada é enviado */
+    const m=(opt.method||"GET").toUpperCase(),ok=(d,s=200)=>({ok:s<400,status:s,json:async()=>d});
+    if(path==="/status")return ok({configured:true});
+    if(path==="/check")return ok({ok:true,role:"team"});
+    if(path==="/docs"){
+      if(m==="GET")return ok({docs:Object.entries(DEMO_STORE).map(([key,data])=>({key,data}))});
+      const b=JSON.parse(opt.body||"{}");if(m==="PUT")DEMO_STORE[b.key]=b.data;else if(m==="DELETE")delete DEMO_STORE[b.key];return ok({ok:true});
+    }
+    return ok({error:"nao encontrado"},404);
+  }
+  const hd={"content-type":"application/json","x-hub-code":code,"x-hub-user":encodeURIComponent(me),...(KEY?{apikey:KEY,authorization:"Bearer "+KEY}:{}),...(opt.headers||{})};
+  return fetch(API+path,{...opt,headers:hd});
+}
+async function api(path,opt={}){
+  const r=await hubFetch(path,opt);
+  const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error||r.status),{status:r.status});return j;
+}
+function setSt(s){sstate=s;const e=$("#sv"),t=$("#svt");if(e){e.className="sv "+s;t.textContent={ok:"Tudo salvo",sav:"Salvando…",err:"Erro ao salvar"}[s]}}
+function touch(key){dirty.add(key);setSt("sav");clearTimeout(timer);timer=setTimeout(flush,700)}
+async function flush(){
+  const ks=[...dirty];dirty.clear();
+  try{for(const k of ks)await api("/docs",{method:"PUT",body:JSON.stringify({key:k,data:docs[k]})});
+    for(const k of [...gone]){await api("/docs",{method:"DELETE",body:JSON.stringify({key:k})});gone.delete(k)}setSt(dirty.size?"sav":"ok")}
+  catch(e){ks.forEach(k=>dirty.add(k));setSt("err");if(e.status===401)logout()}
+}
+function items(prefix){return Object.entries(docs).filter(([k])=>k.startsWith(prefix+":")).map(([k,v])=>({...v,_k:k,id:k.slice(prefix.length+1)}))}
+function addItem(prefix,data){const id=uid();docs[prefix+":"+id]=data;touch(prefix+":"+id);return id}
+function delItem(k){delete docs[k];dirty.delete(k);gone.add(k);setSt("sav");clearTimeout(timer);timer=setTimeout(flush,300)}
+function D(key,def){return docs[key]||(docs[key]=def)}
+async function pull(first){
+  const j=await api("/docs");const nd={};
+  for(const r of j.docs)if(!gone.has(r.key))nd[r.key]={...r.data};
+  for(const k of dirty)if(docs[k])nd[k]=docs[k];
+  const before=JSON.stringify(docs);docs=nd;return first||JSON.stringify(docs)!==before;
+}
+setInterval(async()=>{if(!code||dirty.size||document.hidden)return;const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;if($("#modal").innerHTML)return;try{if(await pull())render()}catch(e){}},20000);
+
+/* ---------- acesso ---------- */
+function logout(){localStorage.removeItem("hub_code");code="";DEMO=false;boot()}
+async function boot(){
+  const m=(location.hash||"").match(/codigo=([^&]+)/);
+  if(m){code=decodeURIComponent(m[1]);localStorage.setItem("hub_code",code);history.replaceState(null,"",location.pathname)}
+  if(!DEMO&&!API){configGate();return}
+  $("#root").innerHTML='<div class="gate solo"><div class="fm"><p class="lead">Carregando…</p></div></div>';
+  let st;try{st=await (await hubFetch("/status")).json()}catch(e){$("#root").innerHTML='<div class="gate solo"><div class="fm"><h2>Sem conexão</h2><p class="lead">Não consegui falar com o servidor. Tente de novo em instantes.</p><p><button class="btn pri" onclick="boot()">Tentar de novo</button></p></div></div>';return}
+  if(code&&st.configured){try{await api("/check");await pull(true);if(!me){askName();return}start();return}catch(e){if(e.status!==401){gateMsg("Erro de conexão: "+e.message);return}}}
+  if(!st.configured){gateMsg("O servidor ainda não tem o código de acesso (variável HUB_ACCESS_KEY). Veja o passo a passo no README.");return}
+  gate(true)
+}
+function configGate(){
+  $("#root").innerHTML=gateShell(`<h2>Configure o banco</h2><p class="lead">Esta cópia do ATHENA ainda não está ligada a um banco de dados. Copie <b>config.example.js</b> para <b>config.js</b> e preencha <b>API_URL</b> (veja o README).</p><p class="note">Quer só conhecer? Abra a demonstração com dados fictícios. Nada é salvo: ao recarregar a página, tudo volta ao início.</p><p></p><button class="btn pri" id="dm">Ver demonstração (dados fictícios)</button>`);
+  $("#dm").onclick=startDemo;
+}
+async function startDemo(){
+  DEMO=true;Object.keys(DEMO_STORE).forEach(k=>delete DEMO_STORE[k]);
+  Object.entries(window.ATHENA_DEMO||{}).forEach(([k,v])=>{DEMO_STORE[k]=JSON.parse(JSON.stringify(v))});
+  code="demo";if(!me){me="Ana";localStorage.setItem("hub_user",me)}
+  await pull(true);start();
+}
+function askName(){
+  $("#root").innerHTML=gateShell(`<h2>Bem-vindo(a)</h2><p class="lead">Como devemos mostrar seu nome para a equipe?</p><label>Seu nome</label><input id="gu" placeholder="Seu nome"><p></p><button class="btn pri" id="go">Entrar</button>`);
+  const go=()=>{me=$("#gu").value.trim()||"equipe";localStorage.setItem("hub_user",me);start()};$("#go").onclick=go;$("#gu").onkeydown=e=>{if(e.key==="Enter")go()};
+}
+function gateMsg(t){$("#root").innerHTML=`<div class="gate solo"><div class="fm"><p class="lead">${esc(t)}</p><p><button class="btn pri" onclick="boot()">Tentar de novo</button></p></div></div>`}
+function gateShell(inner){return `<div class="gate"><div class="hl"><div class="brand"><div class="mark">A</div><div><h1>ATHENA</h1><div class="sub">Planejamento de marketing</div></div></div><div><h1>Um ano, quatro trimestres, <em>uma só visão.</em></h1></div><div class="big">2027</div><div class="shp s1"></div><div class="shp s2"></div><div class="shp s3"></div><div class="shp s4"></div></div><div class="fm f">${inner}</div></div>`}
+function gate(configured,err){
+  $("#root").innerHTML=gateShell(`<h2>Entrar no Hub</h2><p class="lead">Digite o código da equipe para entrar.</p>
+  <label>Seu nome</label><input id="gu" value="${esc(me)}" placeholder="Como aparece para a equipe">
+  <label>Código da equipe</label><input id="gc" type="password" autocomplete="current-password">
+  <p style="color:var(--bad);min-height:20px;font-size:13px" id="ge">${esc(err||"")}</p><p></p><button class="btn pri" id="go">Entrar</button>`);
+  const go=async()=>{me=$("#gu").value.trim()||"equipe";const c=$("#gc").value;localStorage.setItem("hub_user",me);
+    try{code=c;await api("/check");localStorage.setItem("hub_code",c);await pull(true);start()}
+    catch(e){code="";$("#ge").textContent=e.status===401?"Código incorreto.":e.message}};
+  $("#go").onclick=go;$("#gc").onkeydown=e=>{if(e.key==="Enter")go()};
+}
+function start(){
+  $("#root").innerHTML=`<div class="app"><aside id="nav"></aside><main id="main"></main></div>`;
+  if(!location.hash)location.hash="#/home";route();
+}
+/* ---------- navegação ---------- */
+const NAV=[["home","Início","M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"],["plano","Planejamento 2027","M4 19V9M10 19V5M16 19v-7M22 19H2"],["editorial","Calendário editorial","M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"],["kanban","Cronograma de conteúdo","M4 4h5v16H4zM10 4h5v10h-5zM16 4h4v6h-4z"],["briefing","Briefings","M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"],["midia","Plano de mídia","M3 11v3l14 5V6zM17 9a4 4 0 0 1 0 6"],["estoque","Estoque","M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"],["projecao","Projeção 2027","M3 17l6-6 4 4 8-8M15 7h6v6"],["acesso","Equipe e acesso","M16 20v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M21 20v-1a4 4 0 0 0-3-3.9"]];
+function route(){
+  const h=(location.hash||"#/home").slice(2).split("/"),k=h[0];
+  $("#nav").innerHTML=`<div class="rail"><div class="brand"><div class="mark">A</div><div class="lb"><h1>ATHENA</h1><div class="sub">Planejamento de marketing</div></div></div><div class="kbd" onclick="palette()"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="lb">Buscar ou ir para…</span><kbd class="lb">Ctrl K</kbd></div>`+NAV.map(([a,l,ic])=>`<a href="#/${a}" class="nv ${a===k?"on":""}"><svg viewBox="0 0 24 24"><path d="${ic}"/></svg><span class="lb">${l}</span></a>`).join("")+`<div class="foot"><div class="row1"><span id="sv" class="sv"><i class="dot"></i><span class="lb" id="svt">Tudo salvo</span></span></div><div class="row1"><span class="lb">Olá, ${esc(me)}</span></div><button class="theme lb" onclick="toggleTheme()">Alternar claro / escuro</button></div></div>`;
+  const mn=$("#main");mn.classList.add("anim");setSt(sstate);render();stagger();window.scrollTo(0,0);fx();setTimeout(()=>mn.classList.remove("anim"),1700);
+}
+window.addEventListener("hashchange",()=>code&&route());
+function render(){
+  const k=(location.hash||"#/home").slice(2).split("/")[0];
+  ({home,plano,editorial,kanban,briefing,midia,estoque,projecao,acesso}[k]||home)();
+}
+const head=(t,l,x="")=>`<div class="top"><div><h2>${t}</h2>${l?`<p class="lead">${l}</p>`:""}</div><div class="noprint">${x}</div></div>`;
+/* ligação de campos */
+function F(key,path,type,extra=""){const v=getP(docs[key],path);return `data-b="${key}|${path}" ${extra}`+(type==="num"?` type="number" step="any" value="${esc(v)}"`:` value="${esc(v)}"`)}
+function getP(o,p){return p.split(".").reduce((a,k)=>a==null?"":a[k],o)??""}
+function setP(o,p,v){const ks=p.split(".");let a=o;for(let i=0;i<ks.length-1;i++){a=a[ks[i]]??(a[ks[i]]={})}a[ks[ks.length-1]]=v}
+document.addEventListener("input",e=>{const t=e.target;if(!t.dataset||!t.dataset.b)return;const[key,path]=t.dataset.b.split("|");setP(docs[key],path,t.type==="number"&&t.value!==""?num(t.value):t.value);touch(key);});
+document.addEventListener("change",e=>{const t=e.target;if(t.dataset&&t.dataset.b&&(t.tagName==="SELECT"||t.dataset.re))render()});
+function live(){const f=window.__live;f&&f()}
+/* ---------- início ---------- */
+let cm=0;
+function calHTML(){
+  const hoje=new Date(),base=hoje.getFullYear()===2027?hoje:null;if(!cm)cm=base?base.getMonth()+1:1;
+  const first=new Date(2027,cm-1,1).getDay(),dim=new Date(2027,cm,0).getDate(),evs={};
+  CAL.forEach(([mm,d,ev,tp])=>{if(mm===cm)evs[d]={ev,tp}});
+  const td=(base&&base.getMonth()+1===cm)?base.getDate():0;
+  let g=["D","S","T","Q","Q","S","S"].map(x=>`<span class="h">${x}</span>`).join("");
+  for(let i=0;i<first;i++)g+='<a class="z"></a>';
+  for(let d=1;d<=dim;d++){const e=evs[d];g+=`<a href="#/editorial/m${cm}" class="${e?"ev"+(e.tp==="Feriado"?" hol":""):""}${d===td?" today":""}"${e?` title="${esc(e.ev)}"`:""}>${d}</a>`}
+  return `<div class="ph"><span>${MESES[cm-1]} 2027</span><span class="nav"><button data-cm="-1" aria-label="Mês anterior">‹</button> <button data-cm="1" aria-label="Próximo mês">›</button></span></div><div class="cg">${g}</div>`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-cm]");if(b){cm=((cm-1+ +b.dataset.cm+12)%12)+1;$("#cal").innerHTML=calHTML()}});
+const ARW='<svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+function home(){
+  const c=items("conteudo"),m=items("midia"),hoje=new Date(),ini=new Date(hoje.toDateString());
+  const prox=CAL.map(([mm,d,ev,tp])=>({dt:new Date(2027,mm-1,d),mm,d,ev,tp})).filter(x=>x.dt>=ini).sort((a,b)=>a.dt-b.dt).slice(0,5);
+  const acoes=TRI.flatMap(([q])=>(getQ(q).acoes||[])),feitas=acoes.filter(a=>a.st==="Concluída").length,pct=acoes.length?Math.round(feitas/acoes.length*100):0;
+  const hr=hoje.getHours(),sd=hr<12?"Bom dia":hr<18?"Boa tarde":"Boa noite";
+  const emAnd=c.filter(x=>x.st!=="Publicado").length,pub=c.filter(x=>x.st==="Publicado").length,verba=m.reduce((a,x)=>a+num(x.verba),0);
+  const porTri=TRI.map(([q])=>m.filter(x=>x.ini&&tri(MESES.indexOf(x.ini)+1)===q).reduce((a,x)=>a+num(x.verba),0)),mx=Math.max(1,...porTri);
+  const CO=["var(--l)","var(--y)","var(--b)","var(--g)","var(--m)"],cnt=COLS.map(st=>c.filter(x=>x.st===st).length),tot=c.length;let off=0;
+  const segs=tot?cnt.map((n,i)=>{const len=n/tot*251.3,r=n?`<circle cx="60" cy="60" r="40" stroke="${CO[i]}" stroke-dasharray="${Math.max(1,len-7)} 251.3" stroke-dashoffset="${-off}" style="animation-delay:${i*120}ms"/>`:"";off+=len;return r}).join(""):'<circle cx="60" cy="60" r="40" stroke="var(--line)" stroke-dasharray="251.3 251.3"/>';
+  const qb=TRI.map(([q])=>{const a=getQ(q).acoes||[];return a.length?a.filter(x=>x.st==="Concluída").length/a.length:0});
+  const nx=prox[0];
+  $("#main").innerHTML=`<div class="top"><div><h2>${sd}, <em>${esc(me)}</em></h2><p class="lead">${hoje.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"})}. ${acoes.length?`O plano de 2027 está ${pct}% concluído.`:"Comece definindo o plano de cada trimestre."}</p></div><div class="noprint"><button class="btn pri" onclick="editCont(null)">+ Novo conteúdo</button></div></div>
+  <div class="hm"><div class="hm-l">
+  <div class="bento">
+   <div class="tile ty link" onclick="location.hash='#/plano'"><div class="tt">Ações concluídas<span class="go">${ARW}</span></div><div><div class="n">${acoes.length?`<span data-cu="${pct}" data-f="pct">${pct}%</span>`:"–"}</div><div class="l">${feitas} de ${acoes.length} ações</div></div><div class="mini">${qb.map(v=>`<i style="height:${Math.max(10,v*100)}%"></i>`).join("")}</div></div>
+   <div class="tile tp link" onclick="location.hash='#/kanban'"><div class="tt">Em andamento<span class="go">${ARW}</span></div><div><div class="n"><span data-cu="${emAnd}">${emAnd}</span></div><div class="l">${pub} publicados · ${tot} no total</div></div></div>
+   <div class="tile tl link" onclick="location.hash='#/midia'"><div class="tt">Verba de mídia<span class="go">${ARW}</span></div><div><div class="n" style="font-size:34px"><span data-cu="${verba}" data-f="brl">${brl(verba)}</span></div><div class="l">${m.length} linha${m.length===1?"":"s"} de mídia</div></div></div>
+   <div class="tile tg link" onclick="location.hash='#/editorial${nx?"/m"+nx.mm:""}'"><div class="tt">Próxima data<span class="go">${ARW}</span></div><div><div class="n">${nx?pad(nx.d)+"/"+pad(nx.mm):"–"}</div><div class="l">${nx?esc(nx.ev):"sem datas à frente"}</div></div></div>
+  </div>
+  <div class="two"><div class="panel"><div class="ph"><span>Verba por trimestre</span><span class="pill">${brl(verba)}</span></div><div class="bars">${porTri.map((v,i)=>`<div class="bc"><b>${v?brl(v):"–"}</b><div class="bw"><i style="height:${Math.max(6,v/mx*100)}%;--c:${["var(--y)","var(--p)","var(--l)","var(--g)"][i]};animation-delay:${i*100}ms"></i></div><span>${i+1}º tri</span></div>`).join("")}</div></div>
+  <div class="panel"><div class="ph"><span>Conteúdos por status</span></div><div class="donut"><div style="position:relative"><svg viewBox="0 0 120 120">${segs}</svg><div class="ctr"><div>${tot}<small>conteúdos</small></div></div></div><div class="leg">${COLS.map((st,i)=>`<div><i style="--c:${CO[i]}"></i>${st}<b>${cnt[i]}</b></div>`).join("")}</div></div></div></div>
+  <h3>Trimestres</h3><div class="cards pastel">${TRI.map(([q,n,r])=>{const d=getQ(q),a=d.acoes||[],f=a.filter(x=>x.st==="Concluída").length;return`<div class="card link" onclick="location.hash='#/plano/${q}'"><b>${n}</b> <span class="note">${r}</span><div style="margin:8px 0;min-height:38px;font-weight:500">${esc(d.tema)||'<span class="note">Sem tema ainda</span>'}</div><div class="bar"><i style="width:${a.length?f/a.length*100:0}%"></i></div><div class="l">${f}/${a.length} ações</div></div>`}).join("")}</div>
+  </div><div class="hm-r"><div class="panel cal" id="cal">${calHTML()}</div><div class="panel" style="margin-top:16px"><div class="ph"><span>Próximas datas</span></div><div class="tln">${prox.map(x=>`<div class="ti" onclick="location.hash='#/editorial/m${x.mm}'"><div class="dt">${pad(x.d)}<small>${MESES[x.mm-1].slice(0,3)}</small></div><div class="tx">${esc(x.ev)}<small>${esc(x.tp)}</small></div></div>`).join("")||'<div class="note">Sem datas à frente.</div>'}</div></div></div></div>`;
+}
+/* ---------- planejamento ---------- */
+function getQ(q){return D(q,{tema:"",objetivos:["","",""],metas:[],acoes:[],verba:"",obs:""})}
+function plano(){
+  const sub=(location.hash.split("/")[2]||"ano");
+  const a=D("ano",{obj:"",publico:"",posic:"",mensagem:"",verba:""});
+  let h=head("Planejamento estratégico 2027","Visão do ano e um bloco para cada trimestre.")+
+  `<div class="tabs"><div class="tab ${sub==="ano"?"on":""}" onclick="location.hash='#/plano/ano'">Visão do ano</div>${TRI.map(([q,n,r])=>`<div class="tab ${sub===q?"on":""}" onclick="location.hash='#/plano/${q}'">${n}<small>${r}</small></div>`).join("")}</div>`;
+  if(sub==="ano"){
+    h+=`<div class="card f"><label>Objetivo principal de marketing e comunicação em 2027</label><textarea data-b="ano|obj">${esc(a.obj)}</textarea>
+    <label>Público prioritário</label><textarea data-b="ano|publico">${esc(a.publico)}</textarea>
+    <label>Posicionamento (como queremos ser vistos)</label><textarea data-b="ano|posic">${esc(a.posic)}</textarea>
+    <label>Mensagem central do ano</label><textarea data-b="ano|mensagem">${esc(a.mensagem)}</textarea>
+    <label>Verba anual de marketing (R$)</label><input type="number" step="any" data-b="ano|verba" value="${esc(a.verba)}"></div>`;
+    $("#main").innerHTML=h;fixTA();return;
+  }
+  const d=getQ(sub),ni=TRI.find(x=>x[0]===sub),meses=[0,1,2].map(i=>(+sub[1]-1)*3+i+1);
+  const cont=items("conteudo").filter(x=>x.data&&tri(+x.data.slice(5,7))===sub),mid=items("midia").filter(x=>x.ini&&tri(MESES.indexOf(x.ini)+1)===sub);
+  h+=`<div class="cards pastel" style="margin-bottom:16px"><div class="card"><div class="n">${cont.length}</div><div class="l">conteúdos planejados no trimestre</div></div><div class="card"><div class="n">${brl(mid.reduce((a,x)=>a+num(x.verba),0))}</div><div class="l">de mídia começando no trimestre</div></div><div class="card"><div class="n">${(d.acoes||[]).filter(x=>x.st==="Concluída").length}/${(d.acoes||[]).length}</div><div class="l">ações concluídas</div></div></div>
+  <div class="grid2"><div class="card f"><h3 style="margin:0">Foco do trimestre</h3><label>Tema / foco</label><input data-b="${sub}|tema" value="${esc(d.tema)}">
+   <label>Objetivos (até 3)</label>${[0,1,2].map(i=>`<input style="margin-bottom:5px" data-b="${sub}|objetivos.${i}" value="${esc(d.objetivos[i])}" placeholder="Objetivo ${i+1}">`).join("")}
+   <label>Verba do trimestre (R$)</label><input type="number" step="any" data-b="${sub}|verba" value="${esc(d.verba)}">
+   <label>Datas importantes e observações</label><textarea data-b="${sub}|obs">${esc(d.obs)}</textarea>
+   <p class="note">Meses: ${meses.map(m=>`<a href="#/editorial/m${m}">${MESES[m-1]}</a>`).join(" · ")}</p></div>
+  <div class="card f"><h3 style="margin:0">Metas do trimestre</h3><div class="note">Nome, meta e resultado atual.</div>
+   ${d.metas.map((m,i)=>`<div class="row3"><input data-b="${sub}|metas.${i}.n" value="${esc(m.n)}" placeholder="Ex.: novos seguidores"><input type="number" step="any" data-b="${sub}|metas.${i}.meta" value="${esc(m.meta)}" placeholder="Meta"><input type="number" step="any" data-b="${sub}|metas.${i}.atual" value="${esc(m.atual)}" placeholder="Atual"><button class="btn sm del" data-rm="${sub}|metas|${i}">✕</button></div>${m.meta?`<div class="bar"><i style="width:${Math.min(100,num(m.atual)/num(m.meta)*100)}%"></i></div>`:""}`).join("")}
+   <p><button class="btn sm" data-add="${sub}|metas">+ Meta</button></p></div></div>
+  <div class="card f" style="margin-top:14px"><h3 style="margin:0">Principais ações</h3>
+   ${d.acoes.map((x,i)=>`<div class="row"><input data-b="${sub}|acoes.${i}.t" value="${esc(x.t)}" placeholder="O que será feito"><input data-b="${sub}|acoes.${i}.resp" value="${esc(x.resp)}" placeholder="Responsável"><select data-b="${sub}|acoes.${i}.st">${opts(STAT,x.st)}</select><button class="btn sm del" data-rm="${sub}|acoes|${i}">✕</button></div>`).join("")}
+   <p><button class="btn sm" data-add="${sub}|acoes">+ Ação</button></p></div>`;
+  $("#main").innerHTML=h;fixTA();
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-add]"),r=e.target.closest("[data-rm]");
+  if(a){const[k,f]=a.dataset.add.split("|");docs[k][f].push(f==="metas"?{n:"",meta:"",atual:""}:{t:"",resp:"",st:"Não iniciada"});touch(k);render()}
+  if(r){const[k,f,i]=r.dataset.rm.split("|");docs[k][f].splice(+i,1);touch(k);render()}
+});
+function fixTA(){document.querySelectorAll("textarea").forEach(t=>{t.style.height="auto";t.style.height=Math.max(64,t.scrollHeight+2)+"px"})}
+document.addEventListener("input",e=>{if(e.target.tagName==="TEXTAREA"){e.target.style.height="auto";e.target.style.height=e.target.scrollHeight+2+"px"}});
+/* ---------- conteúdo: modal compartilhado ---------- */
+function editCont(id,pre){
+  const k="conteudo:"+id,c=id?docs[k]:{titulo:"",data:pre?.data||"2027-01-04",canal:"Instagram",formato:"Reels",st:pre?.st||"Ideia",resp:"",obs:"",ref:pre?.ref||""};
+  modal(`<h3 style="margin-top:0">${id?"Editar conteúdo":"Novo conteúdo"}</h3><div class="f"><label>Título / pauta</label><input id="c_t" value="${esc(c.titulo)}">
+  <div class="cols"><div><label>Data de publicação</label><input type="date" id="c_d" value="${esc(c.data)}" min="2027-01-01" max="2027-12-31"></div><div><label>Status</label><select id="c_s">${opts(COLS,c.st)}</select></div></div>
+  <div class="cols"><div><label>Canal</label><select id="c_c">${opts(CANAIS,c.canal)}</select></div><div><label>Formato</label><select id="c_f">${opts(FORMATOS,c.formato)}</select></div></div>
+  <label>Responsável</label><input id="c_r" value="${esc(c.resp)}"><label>Data do calendário relacionada</label><input id="c_ref" value="${esc(c.ref||"")}" placeholder="Ex.: Dia do Consumidor"><label>Detalhes (texto, ideia, links)</label><textarea id="c_o">${esc(c.obs)}</textarea></div>
+  <p><button class="btn pri" id="c_ok">Salvar</button> <button class="btn" onclick="closeModal()">Cancelar</button> ${id?'<button class="btn del" id="c_del" style="float:right">Apagar</button>':""}</p>`);
+  $("#c_ok").onclick=()=>{const v={titulo:$("#c_t").value.trim(),data:$("#c_d").value,st:$("#c_s").value,canal:$("#c_c").value,formato:$("#c_f").value,resp:$("#c_r").value,ref:$("#c_ref").value,obs:$("#c_o").value};if(!v.titulo){$("#c_t").focus();return}
+    if(id){docs[k]=v;touch(k)}else addItem("conteudo",v);closeModal();render()};
+  if(id)$("#c_del").onclick=()=>{if(confirm("Apagar este conteúdo?")){delItem(k);closeModal();render()}};
+}
+/* ---------- calendário editorial ---------- */
+let fCanal="";
+function editorial(){
+  const all=items("conteudo").filter(x=>!fCanal||x.canal===fCanal);
+  const sub=location.hash.split("/")[2];
+  $("#main").innerHTML=head("Calendário editorial 2027","Datas do calendário (feriados e datas comemorativas) com os conteúdos planejados em cada uma. Clique em “+ pauta” para criar um conteúdo; ele aparece também no cronograma (kanban).",`<button class="btn pri" id="np">+ Novo conteúdo</button>`)+
+  `<div class="chips"><b>Canal:</b>${CANAIS.map(c=>`<span class="chip ${fCanal===c?"on":""}" data-fc="${esc(c)}">${esc(c)}</span>`).join("")}</div>
+  <div class="ribbon">${MESES.map((m,i)=>`<a href="#/editorial/m${i+1}" data-go="m${i+1}">${m.slice(0,3)}<b>${all.filter(x=>x.data&&+x.data.slice(5,7)===i+1).length}</b></a>`).join("")}</div>`+
+  MESES.map((m,i)=>{const mm=i+1,ds=CAL.filter(x=>x[0]===mm).sort((a,b)=>a[1]-b[1]),its=all.filter(x=>x.data&&+x.data.slice(5,7)===mm),dias=new Set(ds.map(x=>x[1]));
+    const livres=its.filter(x=>!dias.has(+x.data.slice(8,10))).sort((a,b)=>a.data.localeCompare(b.data));
+    const itH=x=>`<div class="it" data-ec="${x.id}"><span class="pill ${x.st==="Publicado"?"d":x.st==="Ideia"?"":"s"}">${esc(x.st)}</span><b>${esc(x.titulo)}</b><span class="note" style="margin:0">${esc(x.canal)} · ${esc(x.formato)}</span></div>`;
+    return`<section class="month" id="m${mm}"><h4>${m}<small>${its.length} conteúdo${its.length===1?"":"s"} · tema do mês: ${TEMAS[i]}</small></h4>`+
+    ds.map(([_,d,ev,tp,wk,nt])=>`<div class="date ${tp==="Feriado"?"hol":""}"><div class="d">${pad(d)}<small>${dowM(mm,d)}</small></div><div><div class="t">${esc(ev)} <span class="pill ${tp==="Feriado"?"f":tp==="Comercial"?"c":""}">${esc(tp)}</span></div>${nt?`<div class="s">${esc(nt)}</div>`:""}${its.filter(x=>+x.data.slice(8,10)===d).map(itH).join("")}</div><div class="acts"><button class="btn sm" data-np="2027-${pad(mm)}-${pad(d)}|${esc(ev)}">+ pauta</button></div></div>`).join("")+
+    `<div class="date"><div class="d">…<small>livres</small></div><div><div class="t">Outras pautas do mês</div>${livres.map(itH).join("")||'<div class="s">Nenhuma ainda.</div>'}</div><div class="acts"><button class="btn sm" data-np="2027-${pad(mm)}-01|">+ pauta</button></div></div></section>`}).join("");
+  $("#np").onclick=()=>editCont(null);if(sub)setTimeout(()=>document.getElementById(sub)?.scrollIntoView(),50);
+}
+document.addEventListener("click",e=>{const t=e.target;
+  if(t.dataset.fc!==undefined&&t.classList.contains("chip")){fCanal=fCanal===t.dataset.fc?"":t.dataset.fc;render()}
+  if(t.dataset.go){e.preventDefault();history.replaceState(null,"","#/editorial/"+t.dataset.go);document.getElementById(t.dataset.go)?.scrollIntoView()}
+  if(t.dataset.np){const[d,r]=t.dataset.np.split("|");editCont(null,{data:d,ref:r})}
+  const ec=t.closest("[data-ec]");if(ec)editCont(ec.dataset.ec);
+});
+/* ---------- kanban ---------- */
+let kMes="",kCanal="";
+function kanban(){
+  const all=items("conteudo").filter(x=>(!kMes||(x.data&&+x.data.slice(5,7)===+kMes))&&(!kCanal||x.canal===kCanal)).sort((a,b)=>(a.data||"").localeCompare(b.data||""));
+  $("#main").innerHTML=head("Cronograma de conteúdo","Arraste os cartões entre as colunas conforme o andamento. Os mesmos conteúdos aparecem no calendário editorial.",`<button class="btn pri" id="nk">+ Novo conteúdo</button>`)+
+  `<div class="tools" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px"><select id="km" style="width:auto"><option value="">Todos os meses</option>${MESES.map((m,i)=>`<option value="${i+1}"${+kMes===i+1?" selected":""}>${m}</option>`).join("")}</select><select id="kc" style="width:auto"><option value="">Todos os canais</option>${opts(CANAIS,kCanal)}</select></div>
+  <div class="kan">${COLS.map(c=>{const L=all.filter(x=>x.st===c);return`<div class="col" data-col="${c}"><h4>${c}<span class="pill">${L.length}</span></h4>${L.map(x=>`<div class="kc" draggable="true" data-kid="${x.id}" data-ec="${x.id}"><b>${esc(x.titulo)}</b><div class="m"><span class="pill c">${x.data?x.data.slice(8,10)+"/"+x.data.slice(5,7):"sem data"}</span><span>${esc(x.canal)}</span><span>${esc(x.formato)}</span></div>${x.resp?`<div class="m" style="margin-top:4px">👤 ${esc(x.resp)}</div>`:""}</div>`).join("")}<button class="btn sm" data-nc="${c}">+ cartão</button></div>`}).join("")}</div>`;
+  $("#nk").onclick=()=>editCont(null);$("#km").onchange=e=>{kMes=e.target.value;render()};$("#kc").onchange=e=>{kCanal=e.target.value;render()};
+}
+let dragId=null;
+document.addEventListener("dragstart",e=>{const c=e.target.closest&&e.target.closest("[data-kid]");if(c)dragId=c.dataset.kid});
+document.addEventListener("dragover",e=>{const c=e.target.closest&&e.target.closest("[data-col]");if(c&&dragId){e.preventDefault();c.classList.add("over")}});
+document.addEventListener("dragleave",e=>{const c=e.target.closest&&e.target.closest("[data-col]");if(c)c.classList.remove("over")});
+document.addEventListener("drop",e=>{const c=e.target.closest&&e.target.closest("[data-col]");if(c&&dragId){e.preventDefault();const k="conteudo:"+dragId;if(docs[k]){docs[k].st=c.dataset.col;touch(k)}dragId=null;render()}});
+document.addEventListener("click",e=>{const n=e.target.closest("[data-nc]");if(n)editCont(null,{st:n.dataset.nc})});
+/* ---------- briefing ---------- */
+const BR=[
+["Sobre a empresa",[["empresa","Empresa","Nome da empresa"],["contato","Pessoa de contato (nome, e-mail, WhatsApp)",""],["sobre","Quem somos e o que fazemos","","area"]]],
+["O projeto",[["projeto","Nome do projeto / campanha",""],["contexto","Contexto: por que isso agora?","","area"],["objetivo","Objetivo principal (o que deve mudar depois do projeto)","","area"],["metas","Metas e como vamos medir sucesso","Ex.: leads, vendas, alcance, seguidores","area"]]],
+["Público e mensagem",[["publico","Público-alvo (quem queremos atingir)","","area"],["mensagem","Mensagem principal","","area"],["tom","Tom de voz","Ex.: próximo, técnico, descontraído"],["diferenciais","Diferenciais e provas (por que nós?)","","area"]]],
+["Entrega e referências",[["entregaveis","O que esperamos receber (entregáveis)","","area"],["canais","Canais e formatos","","area"],["refs","Referências que gostamos (links)","","area"],["concorrentes","Concorrentes e o que não queremos parecer","","area"],["restricoes","Restrições e cuidados (marca, legal, prazos fixos)","","area"]]],
+["Prazo, verba e aprovação",[["prazo","Prazos importantes","Ex.: briefing em, 1ª versão em, entrega final em"],["verba","Verba disponível (R$)",""],["aprov","Quem aprova e como","Ex.: nome, etapas, prazo de resposta"],["extra","Outras informações","","area"]]]];
+function briefing(){
+  const b=D("briefing",{});
+  $("#main").innerHTML=head("Briefings","Documento padrão de projeto. Preencha, depois copie o texto, baixe ou imprima em PDF.",`<button class="btn" id="bcp">Copiar texto</button> <button class="btn" id="bdl">Baixar (.md)</button> <button class="btn pri" onclick="window.print()">Imprimir / PDF</button>`)+
+  BR.map(([t,fs])=>`<div class="bsec f"><h3>${t}</h3>${fs.map(([k,l,ph,ty])=>`<label>${l}</label>${ty==="area"?`<textarea data-b="briefing|${k}" placeholder="${esc(ph)}">${esc(b[k]??"")}</textarea>`:`<input data-b="briefing|${k}" value="${esc(b[k]??"")}" placeholder="${esc(ph)}">`}`).join("")}</div>`).join("");
+  fixTA();
+  const txt=()=>"# Briefing"+(b.projeto?": "+b.projeto:"")+"\n\n"+BR.map(([t,fs])=>"## "+t+"\n"+fs.map(([k,l,ph])=>`**${l}**\n${(b[k]??"")||"—"}\n`).join("\n")).join("\n");
+  $("#bcp").onclick=()=>{navigator.clipboard.writeText(txt()).then(()=>toast("Texto copiado"))};
+  $("#bdl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt()],{type:"text/markdown"}));a.download="briefing.md";a.click()};
+}
+/* ---------- plano de mídia ---------- */
+function midia(){
+  const m=items("midia").sort((a,b)=>MESES.indexOf(a.ini)-MESES.indexOf(b.ini));
+  const tot=m.reduce((a,x)=>a+num(x.verba),0),porTri=TRI.map(([q])=>m.filter(x=>x.ini&&tri(MESES.indexOf(x.ini)+1)===q).reduce((a,x)=>a+num(x.verba),0));
+  const porCanal={};m.forEach(x=>{porCanal[x.canal||"Sem canal"]=(porCanal[x.canal||"Sem canal"]||0)+num(x.verba)});
+  const mx=Math.max(1,...Object.values(porCanal));
+  $("#main").innerHTML=head("Plano de mídia 2027","Onde, quando e com quanto vamos investir em cada canal.",`<button class="btn pri" id="nm">+ Linha de mídia</button>`)+
+  `<div class="cards pastel" style="margin-bottom:16px"><div class="card"><div class="n">${brl(tot)}</div><div class="l">total planejado</div></div>${TRI.map(([q,n],i)=>`<div class="card"><div class="n" style="font-size:22px">${brl(porTri[i])}</div><div class="l">${n}</div></div>`).join("")}</div>
+  <div class="tablewrap"><table><thead><tr><th>Canal</th><th>Tipo</th><th>Objetivo</th><th>Início</th><th>Fim</th><th>Verba (R$)</th><th>Alcance estimado</th><th>Resultado esperado</th><th>Status</th><th></th></tr></thead><tbody>
+  ${m.map(x=>{const k="midia:"+x.id;return`<tr><td><select data-b="${k}|canal">${opts(CANAIS,x.canal,1)}</select></td><td><select data-b="${k}|tipo">${opts(TIPOS,x.tipo,1)}</select></td><td><input data-b="${k}|obj" value="${esc(x.obj)}"></td><td><select data-b="${k}|ini">${opts(MESES,x.ini,1)}</select></td><td><select data-b="${k}|fim">${opts(MESES,x.fim,1)}</select></td><td><input type="number" step="any" data-b="${k}|verba" value="${esc(x.verba)}" data-re="1" style="min-width:90px"></td><td><input data-b="${k}|alcance" value="${esc(x.alcance)}"></td><td><input data-b="${k}|resultado" value="${esc(x.resultado)}"></td><td><select data-b="${k}|st">${opts(STAT,x.st)}</select></td><td><button class="btn sm del" data-dm="${x.id}">✕</button></td></tr>`}).join("")||'<tr><td colspan="10" class="note" style="padding:14px">Nenhuma linha ainda. Clique em “+ Linha de mídia”.</td></tr>'}</tbody></table></div>
+  ${Object.keys(porCanal).length?`<h3>Verba por canal</h3><div class="card">${Object.entries(porCanal).map(([c,v])=>`<div style="display:grid;grid-template-columns:140px 1fr 110px;gap:10px;align-items:center;margin:5px 0"><span>${esc(c)}</span><div class="bar"><i style="width:${v/mx*100}%;background:var(--b)"></i></div><span>${brl(v)}</span></div>`).join("")}</div>`:""}`;
+  $("#nm").onclick=()=>{addItem("midia",{canal:"",tipo:"Pago",obj:"",ini:"",fim:"",verba:"",alcance:"",resultado:"",st:"Não iniciada"});render()};
+}
+document.addEventListener("click",e=>{const d=e.target.closest("[data-dm]");if(d&&confirm("Apagar esta linha?")){delItem("midia:"+d.dataset.dm);render()}});
+window.__live=()=>{if(location.hash.startsWith("#/estoque")){if(!document.activeElement||!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))estoque();return}if(location.hash.startsWith("#/midia")){const a=document.activeElement,k=a&&a.dataset.b;const y=scrollY;midia();if(k){const n=document.querySelector(`[data-b="${k}"]`);n&&n.focus()}scrollTo(0,y)}};
+
+/* ---------- estoque ---------- */
+const E_CAT=["Brinde","Material impresso","Uniforme / vestuário","Material de PDV","Embalagem","Amostra","Outro"];
+const E_UN=["un","kit","cx","pct","par","m","rolo"];
+let eFil={q:"",cat:"",tipo:"",item:""};
+function eSaldo(){const s={};items("estmov").forEach(m=>{s[m.item]=(s[m.item]||0)+(m.tipo==="Saída"?-1:1)*num(m.qtd)});return s}
+function estoque(){
+  const it=items("estoque").sort((a,b)=>(a.nome||"").localeCompare(b.nome||"")),mv=items("estmov"),sd=eSaldo();
+  const hoje=new Date().toISOString().slice(0,10),nm=id=>{const x=it.find(i=>i.id===id);return x?x.nome||"(sem nome)":"(item apagado)"};
+  const baixo=it.filter(x=>sd[x.id]!==undefined||num(x.min)>0).filter(x=>(sd[x.id]||0)<=num(x.min)&&num(x.min)>0);
+  const valor=it.reduce((a,x)=>a+Math.max(0,sd[x.id]||0)*num(x.custo),0);
+  const itf=it.filter(x=>(!eFil.cat||x.cat===eFil.cat)&&(!eFil.q||((x.nome||"")+" "+(x.local||"")).toLowerCase().includes(eFil.q.toLowerCase())));
+  const mf=mv.filter(m=>(!eFil.tipo||m.tipo===eFil.tipo)&&(!eFil.item||m.item===eFil.item)).sort((a,b)=>(b.data||"").localeCompare(a.data||"")||0);
+  const ent30=mv.filter(m=>m.tipo!=="Saída").reduce((a,m)=>a+num(m.qtd),0),sai=mv.filter(m=>m.tipo==="Saída").reduce((a,m)=>a+num(m.qtd),0);
+  $("#main").innerHTML=head("Estoque de marketing","Tudo que o marketing guarda (brindes, impressos, materiais). O saldo é calculado sozinho: entradas menos saídas.",`<button class="btn" id="ecsv">Baixar planilha (.csv)</button> <button class="btn pri" id="eni">+ Novo item</button>`)+
+  `<div class="cards pastel" style="margin-bottom:16px"><div class="card"><div class="n">${it.length}</div><div class="l">itens cadastrados</div></div><div class="card"><div class="n">${ent30}</div><div class="l">total de entradas</div></div><div class="card"><div class="n">${sai}</div><div class="l">total de saídas</div></div><div class="card"><div class="n" style="${baixo.length?"color:var(--bad)":""}">${baixo.length}</div><div class="l">com estoque baixo</div></div><div class="card"><div class="n" style="font-size:22px">${brl(valor)}</div><div class="l">valor em estoque (custo)</div></div></div>`+
+  (baixo.length?`<div class="note" style="margin-bottom:14px;color:var(--bad)">Atenção, estoque no mínimo ou abaixo: ${baixo.map(x=>esc(x.nome||"(sem nome)")+" ("+(sd[x.id]||0)+")").join(", ")}</div>`:"")+
+  `<div class="bsec f"><h3>Registrar entrada ou saída</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end">
+   <div><label>Item</label><select id="mi"><option value=""></option>${it.map(x=>`<option value="${x.id}">${esc(x.nome||"(sem nome)")}</option>`).join("")}</select></div>
+   <div><label>Tipo</label><select id="mt"><option>Entrada</option><option>Saída</option></select></div>
+   <div><label>Quantidade</label><input id="mq" type="number" min="0" step="any"></div>
+   <div><label>Data</label><input id="md" type="date" value="${hoje}"></div>
+   <div><label>Responsável</label><input id="mr" value="${esc(me)}"></div>
+   <div><label>Motivo / destino</label><input id="mo" placeholder="Ex.: compra, evento, cliente, perda"></div>
+   <div><button class="btn pri" id="mg">Registrar</button></div></div></div>
+  <h3>Itens e saldo</h3><div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px"><input id="fq" placeholder="Buscar item ou local" value="${esc(eFil.q)}" style="max-width:240px"><select id="fc">${opts(E_CAT,eFil.cat,1)}</select></div>
+  <div class="tablewrap"><table><thead><tr><th>Item</th><th>Categoria</th><th>Un.</th><th>Saldo</th><th>Mínimo</th><th>Custo unit. (R$)</th><th>Local</th><th>Obs.</th><th></th></tr></thead><tbody>
+  ${itf.map(x=>{const k="estoque:"+x.id,s=sd[x.id]||0,bx=num(x.min)>0&&s<=num(x.min);return`<tr><td><input data-b="${k}|nome" value="${esc(x.nome)}" style="min-width:160px"></td><td><select data-b="${k}|cat">${opts(E_CAT,x.cat,1)}</select></td><td><select data-b="${k}|un">${opts(E_UN,x.un||"un")}</select></td><td><b style="${s<0||bx?"color:var(--bad)":""}">${s}</b></td><td><input type="number" step="any" data-b="${k}|min" data-re="1" value="${esc(x.min)}" style="width:80px"></td><td><input type="number" step="any" data-b="${k}|custo" data-re="1" value="${esc(x.custo)}" style="width:90px"></td><td><input data-b="${k}|local" value="${esc(x.local)}"></td><td><input data-b="${k}|obs" value="${esc(x.obs)}"></td><td><button class="btn sm del" data-de="${x.id}">✕</button></td></tr>`}).join("")||'<tr><td colspan="9" class="note" style="padding:14px">Nenhum item ainda. Clique em “+ Novo item” e depois registre a primeira entrada.</td></tr>'}</tbody></table></div>
+  <h3>Histórico de movimentações</h3><div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px"><select id="ft">${opts(["Entrada","Saída"],eFil.tipo,1)}</select><select id="fi"><option value=""></option>${it.map(x=>`<option value="${x.id}"${eFil.item===x.id?" selected":""}>${esc(x.nome||"(sem nome)")}</option>`).join("")}</select></div>
+  <div class="tablewrap"><table><thead><tr><th>Data</th><th>Item</th><th>Tipo</th><th>Qtd.</th><th>Responsável</th><th>Motivo / destino</th><th>Registrado por</th><th></th></tr></thead><tbody>
+  ${mf.map(m=>`<tr><td>${esc((m.data||"").split("-").reverse().join("/"))}</td><td>${esc(nm(m.item))}</td><td style="color:${m.tipo==="Saída"?"var(--bad)":"var(--ok,#2a8a4a)"}"><b>${m.tipo==="Saída"?"↓ Saída":"↑ Entrada"}</b></td><td>${esc(m.qtd)}</td><td>${esc(m.resp)}</td><td>${esc(m.motivo)}</td><td>${esc(m.por)}</td><td><button class="btn sm del" data-dv="${m.id}">✕</button></td></tr>`).join("")||'<tr><td colspan="8" class="note" style="padding:14px">Nenhuma movimentação registrada.</td></tr>'}</tbody></table></div>
+  <p class="note">Dica: a quantidade de cada item nunca é digitada direto. Para corrigir o saldo, registre uma entrada ou saída com o motivo “ajuste de inventário”.</p>`;
+  $("#eni").onclick=()=>{modal(`<h3>Novo item de estoque</h3><div class="f"><label>Nome do item</label><input id="nn" placeholder="Ex.: Caneca personalizada"><label>Categoria</label><select id="nc">${opts(E_CAT,"Brinde")}</select><label>Unidade</label><select id="nu">${opts(E_UN,"un")}</select><label>Quantas unidades tem ao todo agora?</label><input id="nq" type="number" min="0" step="any" placeholder="Ex.: 200"><label>Estoque mínimo (para o alerta)</label><input id="nmn" type="number" min="0" step="any"><label>Custo por unidade (R$)</label><input id="ncu" type="number" min="0" step="any"><label>Local onde fica guardado</label><input id="nl"><p></p><button class="btn pri" id="nok">Cadastrar</button> <button class="btn" onclick="closeModal()">Cancelar</button></div>`);
+    $("#nn").focus();
+    $("#nok").onclick=()=>{const n=$("#nn").value.trim();if(!n)return toast("Informe o nome do item");const q=num($("#nq").value);
+      const id=addItem("estoque",{nome:n,cat:$("#nc").value,un:$("#nu").value,min:$("#nmn").value,custo:$("#ncu").value,local:$("#nl").value.trim(),obs:""});
+      if(q>0)addItem("estmov",{item:id,tipo:"Entrada",qtd:q,data:hoje,resp:me,motivo:"Estoque inicial",por:me});
+      closeModal();toast("Item cadastrado");render()}};
+  $("#fq").oninput=e=>{eFil.q=e.target.value;const p=e.target.selectionStart;estoque();const n=$("#fq");n.focus();n.setSelectionRange(p,p)};
+  $("#fc").onchange=e=>{eFil.cat=e.target.value;estoque()};$("#ft").onchange=e=>{eFil.tipo=e.target.value;estoque()};$("#fi").onchange=e=>{eFil.item=e.target.value;estoque()};
+  $("#mg").onclick=()=>{const i=$("#mi").value,t=$("#mt").value,q=num($("#mq").value);
+    if(!i)return toast("Escolha o item");if(q<=0)return toast("Informe uma quantidade maior que zero");
+    if(t==="Saída"&&q>(sd[i]||0)&&!confirm("A saída é maior que o saldo atual ("+(sd[i]||0)+"). Registrar mesmo assim?"))return;
+    addItem("estmov",{item:i,tipo:t,qtd:q,data:$("#md").value||hoje,resp:$("#mr").value.trim(),motivo:$("#mo").value.trim(),por:me});toast(t+" registrada");render()};
+  $("#ecsv").onclick=()=>{const q=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
+    const a=["Item;Categoria;Unidade;Saldo;Mínimo;Custo unitário;Local"].concat(it.map(x=>[x.nome,x.cat,x.un,sd[x.id]||0,x.min,x.custo,x.local].map(q).join(";")));
+    const b=["Data;Item;Tipo;Quantidade;Responsável;Motivo/destino;Registrado por"].concat(mv.sort((x,y)=>(y.data||"").localeCompare(x.data||"")).map(m=>[m.data,nm(m.item),m.tipo,m.qtd,m.resp,m.motivo,m.por].map(q).join(";")));
+    const l=document.createElement("a");l.href=URL.createObjectURL(new Blob(["\ufeff"+a.join("\n")+"\n\n"+b.join("\n")],{type:"text/csv"}));l.download="estoque-marketing.csv";l.click()};
+}
+document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-de]");
+  if(d){const id=d.dataset.de,n=items("estmov").filter(m=>m.item===id).length;
+    if(confirm(n?"Este item tem "+n+" movimentação(ões). Apagar o item e todo o histórico dele?":"Apagar este item?")){items("estmov").filter(m=>m.item===id).forEach(m=>delItem(m._k));delItem("estoque:"+id);render()}return}
+  const v=e.target.closest("[data-dv]");if(v&&confirm("Apagar esta movimentação? O saldo será recalculado.")){delItem("estmov:"+v.dataset.dv);render()}
+});
+/* ---------- projeção 2027 ---------- */
+const BCB="https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais";
+const PR_DEF=()=>({rec:Array(12).fill(""),rec25:"",inv:"",ticket:"",conv:"",cpl:"",auto:"sim",indice:"ipca",peso:70,wemp:30,
+ macro:{pib:0.7,pibsd:0.46,ipca:5.32,igpm:4.7,ipca26:5.2,selic:13,data:"11/12/2026",fonte:"Relatório Focus (Banco Central), valores padrão"},
+ setor:{c:0,b:0,o:0},ganho:{c:0,b:1,o:2}});
+let pjAuto=false;
+const pct1=x=>(x*100).toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1})+"%";
+const brl0=n=>"R$ "+Math.round(num(n)).toLocaleString("pt-BR");
+async function bcbFocus(){
+  const q=(ind,ref)=>fetch(`${BCB}?$top=1&$filter=${encodeURIComponent(`Indicador eq '${ind}' and DataReferencia eq '${ref}' and baseCalculo eq 0`)}&$orderby=Data%20desc&$format=json`).then(r=>{if(!r.ok)throw new Error("BCB "+r.status);return r.json()}).then(j=>{if(!j.value||!j.value[0])throw new Error("sem dado");return j.value[0]});
+  const [p,i,g,s,i6]=await Promise.all([q("PIB Total","2027"),q("IPCA","2027"),q("IGP-M","2027"),q("Selic","2027"),q("IPCA","2026")]);
+  const dt=p.Data.split("-").reverse().join("/");
+  return {pib:p.Mediana,pibsd:p.DesvioPadrao,ipca:i.Mediana,igpm:g.Mediana,selic:s.Mediana,ipca26:i6.Mediana,data:dt,fonte:`Relatório Focus (Banco Central), ${p.numeroRespondentes} respondentes para o PIB`};
+}
+function projCalc(P){
+  const m=P.macro,rec=P.rec.map(num),tot=rec.reduce((a,b)=>a+b,0),t25=num(P.rec25);
+  const infl=num(P.indice==="igpm"?m.igpm:m.ipca)/100;
+  const empReal=(t25>0&&tot>0)?((tot/t25)/(1+num(m.ipca26)/100)-1):null;
+  const w=empReal===null?0:num(P.wemp)/100,pw=num(P.peso)/100;
+  const pib={c:num(m.pib)-num(m.pibsd),b:num(m.pib),o:num(m.pib)+num(m.pibsd)};
+  const S={};
+  for(const k of ["c","b","o"]){
+    const mercado=(pw*num(P.setor[k])+(1-pw)*pib[k])/100;
+    const real=(1-w)*mercado+w*(empReal??0)+num(P.ganho[k])/100;
+    const nom=(1+real)*(1+infl)-1;
+    S[k]={mercado,real,nom,meta:tot*(1+nom),mes:rec.map(v=>v*(1+nom))};
+  }
+  return {rec,tot,t25,infl,empReal,w,S};
+}
+function projOut(){
+  const P=D("proj",PR_DEF()),R=projCalc(P),el=$("#pjo");if(!el)return;
+  if(!(R.tot>0)){el.innerHTML=`<div class="card"><b>Preencha a receita de 2026 mês a mês</b><p class="note">Assim que houver valores, a estimativa de 2027 aparece aqui, calculada na hora.</p></div>`;return}
+  const L={c:["Conservador","Mercado fraco, sem ganho extra"],b:["Base","Cenário mais provável"],o:["Otimista","Mercado melhor e ganho de participação"]};
+  const b=R.S.b,mx=Math.max(...R.rec,...b.mes,1);
+  let h=`<div class="cards pastel" style="margin-bottom:16px">`+["c","b","o"].map(k=>`<div class="card"><div class="l" style="margin:0 0 8px;font-weight:600">${L[k][0]}</div><div class="n" style="font-size:32px">${pct1(R.S[k].nom)}</div><div class="l">crescimento nominal · real ${pct1(R.S[k].real)}</div><div class="l" style="margin-top:10px;font-weight:600;color:#16130a">Meta ${brl0(R.S[k].meta)}</div><div class="note" style="margin:6px 0 0">${L[k][1]}</div></div>`).join("")+`<div class="card"><div class="l" style="margin:0 0 8px;font-weight:600">Base 2026</div><div class="n" style="font-size:26px">${brl0(R.tot)}</div><div class="l">receita informada</div>${R.empReal===null?"":`<div class="note" style="margin:6px 0 0">Crescimento real 2026: ${pct1(R.empReal)}</div>`}</div></div>`;
+  h+=`<div class="two"><div class="panel"><div class="ph"><span>Mês a mês: 2026 e meta base 2027</span></div>${R.rec.map((v,i)=>`<div style="display:grid;grid-template-columns:38px 1fr 96px;gap:8px;align-items:center;margin:6px 0;font-size:12.5px"><span>${MESES[i].slice(0,3)}</span><div><div class="bar" style="height:7px"><i style="width:${v/mx*100}%;background:var(--line)"></i></div><div class="bar" style="height:7px;margin-top:4px"><i style="width:${b.mes[i]/mx*100}%;background:var(--b)"></i></div></div><span style="text-align:right">${brl0(b.mes[i])}</span></div>`).join("")}<p class="note">Barra cinza: 2026. Barra azul: meta base 2027. Cada mês mantém o peso do próprio 2026 (sazonalidade).</p></div>
+  <div class="panel"><div class="ph"><span>Como o cálculo foi feito</span></div><p class="note" style="margin-top:0">1. Mercado real = ${P.peso}% setor + ${100-num(P.peso)}% PIB (Focus).<br>2. ${R.w>0?`Tendência própria: ${P.wemp}% de peso no crescimento real de 2026 (${pct1(R.empReal)}).<br>`:"Sem receita de 2025, a tendência própria não entra.<br>"}3. Soma o ganho de participação do cenário (${P.ganho.c} / ${P.ganho.b} / ${P.ganho.o} p.p.).<br>4. Nominal = (1 + real) × (1 + ${P.indice==="igpm"?"IGP-M":"IPCA"} ${pct1(R.infl)}) − 1.<br>5. Meta do mês = receita do mês em 2026 × (1 + nominal).</p><p class="note">Fonte macro: ${esc(P.macro.fonte)}, em ${esc(P.macro.data)}. Cenário conservador e otimista usam PIB mediana ∓ 1 desvio-padrão das previsões do mercado.</p></div></div>`;
+  h+=`<h3>Tabela mensal (R$)</h3><div class="tablewrap"><table style="min-width:640px"><thead><tr><th>Mês</th><th>2026</th><th>2027 conservador</th><th>2027 base</th><th>2027 otimista</th></tr></thead><tbody>${R.rec.map((v,i)=>`<tr><td style="padding:10px">${MESES[i]}</td><td style="padding:10px">${brl0(v)}</td><td style="padding:10px">${brl0(R.S.c.mes[i])}</td><td style="padding:10px"><b>${brl0(b.mes[i])}</b></td><td style="padding:10px">${brl0(R.S.o.mes[i])}</td></tr>`).join("")}<tr><td style="padding:10px"><b>Ano</b></td><td style="padding:10px"><b>${brl0(R.tot)}</b></td><td style="padding:10px"><b>${brl0(R.S.c.meta)}</b></td><td style="padding:10px"><b>${brl0(b.meta)}</b></td><td style="padding:10px"><b>${brl0(R.S.o.meta)}</b></td></tr></tbody></table></div>`;
+  const tk=num(P.ticket),cv=num(P.conv)/100,cp=num(P.cpl),inv=num(P.inv);
+  if(tk>0&&cv>0){
+    const f=k=>{const v=R.S[k].meta/tk,l=v/cv;return {v,l,verba:cp>0?l*cp:null}};
+    h+=`<h3>Funil reverso: o que a meta pede do marketing</h3><div class="tablewrap"><table style="min-width:560px"><thead><tr><th>Cenário</th><th>Vendas necessárias</th><th>Leads necessários</th><th>Verba de mídia pelo funil</th></tr></thead><tbody>${["c","b","o"].map(k=>{const x=f(k);return`<tr><td style="padding:10px">${L[k][0]}</td><td style="padding:10px">${Math.round(x.v).toLocaleString("pt-BR")}</td><td style="padding:10px">${Math.round(x.l).toLocaleString("pt-BR")}</td><td style="padding:10px">${x.verba===null?"informe o custo por lead":brl0(x.verba)}</td></tr>`}).join("")}</tbody></table></div><p class="note">Vendas = meta ÷ ticket médio. Leads = vendas ÷ taxa de conversão. Verba = leads × custo por lead.${inv>0?` Mantendo a proporção de 2026 (${pct1(inv/R.tot)} da receita), a verba de marketing base seria ${brl0(b.meta*inv/R.tot)}.`:""}</p>`;
+  }
+  h+=`<p class="note">É uma estimativa de planejamento, não uma previsão exata. Revise a cada trimestre.</p>`;
+  el.innerHTML=h;
+}
+function projecao(){
+  const P=D("proj",PR_DEF()),m=P.macro;
+  const fld=(l,path,extra="",u="")=>`<div><label>${l}${u?` <span class="note" style="margin:0">${u}</span>`:""}</label><input ${F("proj",path,"num",extra)}></div>`;
+  $("#main").innerHTML=head("Projeção 2027","Informe a receita de 2026 e veja a estimativa de crescimento e as metas de 2027, calculadas com PIB, inflação, setor e a sua própria tendência.",`<button class="btn" id="pjcp">Copiar resumo</button> <button class="btn pri" onclick="window.print()">Imprimir / PDF</button>`)+
+  `<div id="pj"><div class="card f"><h3 style="margin-top:0">1. Dados de 2026 (receita por mês, em R$)</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:10px">${MESES.map((n,i)=>`<div><label>${n}</label><input ${F("proj","rec."+i,"num","placeholder=\"0\"")}></div>`).join("")}</div>
+  <h3>Opcionais (deixam a estimativa mais precisa)</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px">${fld("Receita total de 2025","rec25")}${fld("Investimento em marketing 2026 (R$)","inv")}${fld("Ticket médio (R$)","ticket")}${fld("Conversão lead → venda","conv","","(%)")}${fld("Custo por lead (R$)","cpl")}</div></div>
+  <div class="card f" style="margin-top:16px"><h3 style="margin-top:0">2. Premissas de 2027</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px"><div><label>Atualizar do Banco Central</label><select data-b="proj|auto"><option value="sim"${P.auto!=="nao"?" selected":""}>Sim, automático</option><option value="nao"${P.auto==="nao"?" selected":""}>Não, usar meus valores</option></select></div>${fld("PIB 2027 esperado","macro.pib","","(%)")}${fld("Dispersão das previsões do PIB","macro.pibsd","","(p.p.)")}${fld("IPCA 2027","macro.ipca","","(%)")}${fld("IGP-M 2027","macro.igpm","","(%)")}${fld("IPCA 2026","macro.ipca26","","(%)")}
+  <div><label>Índice de preços usado</label><select data-b="proj|indice"><option value="ipca"${P.indice!=="igpm"?" selected":""}>IPCA</option><option value="igpm"${P.indice==="igpm"?" selected":""}>IGP-M</option></select></div>
+  ${fld("Setor real: conservador","setor.c","","(%)")}${fld("Setor real: base","setor.b","","(%)")}${fld("Setor real: otimista","setor.o","","(%)")}${fld("Peso do setor no mercado","peso","","(%)")}${fld("Peso da tendência própria","wemp","","(%)")}${fld("Ganho de participação: conservador","ganho.c","","(p.p.)")}${fld("Ganho de participação: base","ganho.b","","(p.p.)")}${fld("Ganho de participação: otimista","ganho.o","","(p.p.)")}</div>
+  <p class="note" id="pjsrc">Macro: ${esc(m.fonte)}, ${esc(m.data)}. <a href="#" id="pjref">Atualizar agora</a></p>
+  <p class="note">Setor (crescimento real esperado para o seu setor, de uma fonte que você confie) e ganho de participação (ambição do marketing) são premissas editáveis. Começam zerados: preencha com os seus números e revise com a direção.</p></div>
+  <h2 style="font-size:26px;margin:28px 0 12px">Resultado</h2><div id="pjo"></div></div>`;
+  projOut();
+  $("#pjcp").onclick=()=>{const R=projCalc(P);if(!(R.tot>0))return toast("Preencha a receita de 2026");const t=`Projeção 2027 (ATHENA)\nBase 2026: ${brl0(R.tot)}\n`+["c","b","o"].map(k=>`${{c:"Conservador",b:"Base",o:"Otimista"}[k]}: ${pct1(R.S[k].nom)} nominal (${pct1(R.S[k].real)} real), meta ${brl0(R.S[k].meta)}`).join("\n")+`\nMacro: ${P.macro.fonte}, ${P.macro.data}`;navigator.clipboard.writeText(t).then(()=>toast("Resumo copiado"))};
+  const ref=async()=>{try{const x=await bcbFocus();Object.assign(P.macro,x);touch("proj");projecao();toast("Dados do Banco Central atualizados")}catch(e){toast("Banco Central indisponível; mantive os valores atuais")}};
+  $("#pjref").onclick=e=>{e.preventDefault();ref()};
+  if(!pjAuto&&P.auto!=="nao"){pjAuto=true;bcbFocus().then(x=>{Object.assign(P.macro,x);touch("proj");if(location.hash.startsWith("#/projecao")&&!(document.activeElement&&/INPUT|SELECT/.test(document.activeElement.tagName)))projecao()}).catch(()=>{})}
+}
+document.addEventListener("input",e=>{if(e.target.closest&&e.target.closest("#pj"))projOut()});
+/* ---------- acesso ---------- */
+function acesso(){
+  $("#main").innerHTML=head("Equipe e acesso","Como compartilhar e conectar.")+
+  `<div class="card f"><h3 style="margin-top:0">Compartilhar com a equipe</h3><p>Envie este endereço e o código da equipe. Quem entrar pode editar tudo; as mudanças aparecem para todos em até 20 segundos.</p><p><input readonly value="${esc(location.origin+location.pathname)}" onclick="this.select()"></p><p><button class="btn pri" id="lk">Copiar link de acesso (já com o código)</button></p><p class="note">Quem abrir esse link entra direto, só informa o nome. Envie só para a equipe, por canal privado (WhatsApp, e-mail). Se o link vazar, troque o código abaixo.</p>
+  <h3>Trocar o código da equipe</h3><p class="note">O código é definido no servidor (variável HUB_ACCESS_KEY da edge function). Para trocá-lo, altere a variável e avise a equipe: todos precisam entrar de novo com o código novo.</p>
+  <h3>Acesso somente leitura (opcional)</h3><p class="note">Se o servidor tiver a variável HUB_AGENT_KEY, quem souber essa chave consegue apenas consultar os dados (por exemplo, uma integração ou assistente). Ela não altera nada.</p>
+  <p><button class="btn del" id="out">Sair deste navegador</button></p></div>`;
+  $("#out").onclick=logout;$("#lk").onclick=()=>navigator.clipboard.writeText(location.origin+location.pathname+"#codigo="+encodeURIComponent(code)).then(()=>toast("Link copiado"));
+}
+function modal(h){$("#modal").innerHTML=`<div class="modal" onclick="if(event.target===this)closeModal()"><div class="box">${h}</div></div>`}
+function closeModal(){$("#modal").innerHTML=""}
+function toast(t){const d=document.createElement("div");d.className="toast";d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2500)}
+/* ---------- movimento e extras ---------- */
+function stagger(){document.querySelectorAll("#main .top,#main .hero,#main .tile,#main .panel,#main .ti,#main .card,#main .month,#main .bsec,#main .col,#main .tabs,#main .tablewrap,#main .chips,#main .ribbon,#main h3,#main .tools").forEach((e,i)=>e.style.setProperty("--i",Math.min(i,16)));document.querySelectorAll("#main .kc").forEach((e,i)=>e.style.setProperty("--i",Math.min(i,24)))}
+const FM={pct:v=>Math.round(v)+"%",brl:v=>brl(v)};
+function fx(){document.querySelectorAll("[data-cu]").forEach(el=>{const to=+el.dataset.cu,f=FM[el.dataset.f]||(v=>Math.round(v)),t0=performance.now();if(!to)return;const tick=t=>{const k=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-k,4);el.textContent=f(to*e);if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)});
+  document.querySelectorAll(".bar i").forEach(b=>{const w=b.style.width;b.style.width="0";requestAnimationFrame(()=>requestAnimationFrame(()=>b.style.width=w))})}
+function toggleTheme(){const t=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=t;localStorage.setItem("hub_theme",t);$("meta[name=theme-color]").content=t==="dark"?"#060a13":"#f4f1ea"}
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card,.kc,.tab");if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}
+  const b=e.target.closest&&e.target.closest(".btn.pri");document.querySelectorAll(".btn.pri").forEach(x=>{if(x!==b)x.style.transform=""});if(b){const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.25}px)`}});
+document.addEventListener("pointerleave",()=>document.querySelectorAll(".btn.pri").forEach(x=>x.style.transform=""),true);
+addEventListener("scroll",()=>{const h=document.documentElement,sp=$("#sp");if(sp)sp.style.width=(scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+"%"},{passive:true});
+function palette(){
+  const O=[...NAV.map(([a,l])=>({l:"Ir para · "+l,f:()=>location.hash="#/"+a})),{l:"Novo conteúdo",f:()=>editCont(null)},{l:"Alternar claro / escuro",f:toggleTheme},{l:"Sair deste navegador",f:logout}];
+  let sel=0,q="";modal(`<div class="pal"><input id="pq" placeholder="O que você quer fazer?" autocomplete="off"><div id="po"></div></div>`);
+  const draw=()=>{const L=O.filter(o=>o.l.toLowerCase().includes(q));sel=Math.min(sel,Math.max(0,L.length-1));$("#po").innerHTML=L.map((o,i)=>`<div class="o ${i===sel?"on":""}" data-i="${i}">${esc(o.l)}</div>`).join("");$("#po").onclick=e=>{const d=e.target.closest(".o");if(d){closeModal();L[+d.dataset.i].f()}};return L};
+  let L=draw();const i=$("#pq");i.focus();
+  i.oninput=()=>{q=i.value.toLowerCase();sel=0;L=draw()};
+  i.onkeydown=e=>{if(e.key==="ArrowDown"){sel=Math.min(L.length-1,sel+1);L=draw();e.preventDefault()}else if(e.key==="ArrowUp"){sel=Math.max(0,sel-1);L=draw();e.preventDefault()}else if(e.key==="Enter"&&L[sel]){closeModal();L[sel].f()}else if(e.key==="Escape")closeModal()};
+}
+addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"&&code){e.preventDefault();palette()}if(e.key==="Escape"&&$("#modal").innerHTML)closeModal()});
+boot();
+</script>
+</body>
+</html>
